@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#254637">
+  <meta name="description" content="Un regalo virtual de Navidad preparado especialmente para Wara.">
+  <title>Un regalo virtual de Navidad para Wara</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="Regalo virtual de Navidad para Wara, inicio"><span class="brand-mark" aria-hidden="true"></span> UN REGALO PARA WARA</a>
+    <span class="top-note">UN DETALLE DE NAVIDAD</span>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> UNA SORPRESA HECHA PARA WARA</p>
+        <h1>Un regalo<br>por <em>descubrir.</em></h1>
+        <p class="hero-text">¡Hola, Wara! Preparé un regalo virtual de Navidad. Antes de abrirlo, hay una pequeña aventura que quiero compartir contigo.</p>
+        <button class="primary-button" id="startButton">Empezar la aventura <span>↗</span></button>
+        <p class="micro-copy">PISTAS · LUCES · UN REGALO DE NAVIDAD</p>
+      </div>
+      <div class="hero-art">
+        <figure class="hero-photo">
+          <img src="https://images.unsplash.com/photo-1767743189702-5683fde98766?auto=format&amp;fit=crop&amp;w=1100&amp;q=85" alt="Regalos de Navidad bajo un árbol decorado" fetchpriority="high">
+          <figcaption><span>TU REGALO VIRTUAL TE ESTÁ ESPERANDO</span><a href="https://unsplash.com/photos/christmas-presents-wrapped-under-a-decorated-tree-sOYaDxeKcy8" target="_blank" rel="noopener noreferrer">FOTO: JULIA BLUMBERG / UNSPLASH</a></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="mission section" id="mission">
+      <div class="section-heading">
+        <p class="eyebrow">01 / TU AVENTURA NAVIDEÑA</p>
+        <h2>Unas pistas antes de <em>abrir tu regalo.</em></h2>
+        <p>Completa las pistas, enciende las luces y resuelve la adivinanza para descubrir tu regalo navideño.</p>
+      </div>
+      <div class="progress-wrap">
+        <div class="progress-label"><span>AVANCE DE LA AVENTURA</span><strong id="progressText">0 / 5</strong></div>
+        <div class="progress-track" role="progressbar" aria-label="Progreso de la aventura" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0"><div class="progress-fill" id="progressFill"></div></div>
+      </div>
+
+      <div class="clue-grid">
+        <article class="clue-card" data-clue="0">
+          <div class="card-top"><span class="clue-number">PISTA 01</span><span class="lock" id="lock0" aria-label="Pendiente"></span></div>
+          <div class="clue-art adventure-art"><img src="https://images.unsplash.com/photo-1530281700549-e82e7bf110d6?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Un perro corre por el campo" loading="lazy"></div>
+          <h3>Una tierra muy peculiar</h3>
+          <p>Un perro elástico, un niño aventurero y un mundo lleno de dulces. ¿En qué serie viven estas aventuras?</p>
+          <form class="answer-form" data-form="0">
+            <label class="sr-only" for="answer0">Tu respuesta para la pista 1</label>
+            <input id="answer0" type="text" placeholder="Escribe tu respuesta..." autocomplete="off" required>
+            <button aria-label="Comprobar respuesta">→</button>
+          </form>
+          <p class="feedback" id="feedback0" aria-live="polite"></p>
+        </article>
+
+        <article class="clue-card" data-clue="1">
+          <div class="card-top"><span class="clue-number">PISTA 02</span><span class="lock" id="lock1" aria-label="Pendiente"></span></div>
+          <div class="clue-art music-art"><img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Concierto con luces y confeti" loading="lazy"></div>
+          <h3>El rey del pop</h3>
+          <p>Su paso lunar es inolvidable y su música sigue haciendo bailar al mundo. ¿De qué artista hablamos?</p>
+          <form class="answer-form" data-form="1">
+            <label class="sr-only" for="answer1">Tu respuesta para la pista 2</label>
+            <input id="answer1" type="text" placeholder="Escribe tu respuesta..." autocomplete="off" required>
+            <button aria-label="Comprobar respuesta">→</button>
+          </form>
+          <p class="feedback" id="feedback1" aria-live="polite"></p>
+        </article>
+
+        <article class="clue-card" data-clue="2">
+          <div class="card-top"><span class="clue-number">PISTA 03</span><span class="lock" id="lock2" aria-label="Pendiente"></span></div>
+          <div class="clue-art bricks-art"><img src="https://images.unsplash.com/photo-1769700016169-a3aff2356663?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Bloques de construcción de colores" loading="lazy"></div>
+          <h3>Pequeñas piezas, grandes ideas</h3>
+          <p>Se unen de muchas formas para construir flores, ciudades y mundos enteros. ¿Qué son?</p>
+          <form class="answer-form" data-form="2">
+            <label class="sr-only" for="answer2">Tu respuesta para la pista 3</label>
+            <input id="answer2" type="text" placeholder="Escribe tu respuesta..." autocomplete="off" required>
+            <button aria-label="Comprobar respuesta">→</button>
+          </form>
+          <p class="feedback" id="feedback2" aria-live="polite"></p>
+        </article>
+
+        <article class="clue-card riddle-card" data-clue="3">
+          <div class="card-top"><span class="clue-number">ADIVINANZA</span><span class="lock" id="lock3" aria-label="Pendiente"></span></div>
+          <div class="clue-art riddle-art"><img src="https://images.unsplash.com/photo-1674409456842-33466c29002d?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Un reloj de arena que mide el paso del tiempo" loading="lazy"></div>
+          <h3>Piensa un poquito</h3>
+          <p>Tengo arena, pero no soy playa. Cuando me volteas, mido el paso del tiempo. ¿Qué soy?</p>
+          <form class="answer-form" data-form="3">
+            <label class="sr-only" for="answer3">Tu respuesta para la adivinanza</label>
+            <input id="answer3" type="text" placeholder="Escribe tu respuesta..." autocomplete="off" required>
+            <button aria-label="Comprobar respuesta">→</button>
+          </form>
+          <p class="feedback" id="feedback3" aria-live="polite"></p>
+        </article>
+
+        <article class="clue-card star-card" id="starChallenge">
+          <div class="card-top"><span class="clue-number">MINI JUEGO</span><span class="lock" id="starLock" aria-label="Pendiente"></span></div>
+          <div class="clue-art stars-art"><img src="https://images.unsplash.com/photo-1766858771631-8f5f745fb6ab?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Árbol de Navidad iluminado durante la noche" loading="lazy"></div>
+          <h3>Enciende las luces del árbol</h3>
+          <p>Al árbol le falta un poco de brillo. Toca las tres luces para iluminarlo.</p>
+          <div class="star-buttons" role="group" aria-label="Enciende las tres luces del árbol">
+            <button class="star-button" type="button" data-star="0" aria-label="Encender luz 1" aria-pressed="false"></button>
+            <button class="star-button" type="button" data-star="1" aria-label="Encender luz 2" aria-pressed="false"></button>
+            <button class="star-button" type="button" data-star="2" aria-label="Encender luz 3" aria-pressed="false"></button>
+          </div>
+          <p class="feedback" id="starFeedback" aria-live="polite"></p>
+        </article>
+      </div>
+    </section>
+
+    <section class="unlocked section" id="unlocked">
+      <div class="unlock-panel">
+        <div class="unlock-icon" aria-hidden="true"></div>
+        <p class="eyebrow">AVENTURA COMPLETADA</p>
+        <h2>¡Tu sorpresa <em>está lista!</em></h2>
+        <p>Encontraste las pistas, encendiste las luces y resolviste la adivinanza. Tu regalo virtual de Navidad ya te espera.</p>
+        <button class="primary-button" id="revealButton">Abrir mi regalo <span aria-hidden="true">+</span></button>
+      </div>
+    </section>
+
+    <section class="gift-section section" id="gift" aria-hidden="true">
+      <div class="section-heading">
+        <p class="eyebrow">02 / UN REGALO VIRTUAL PARA VOS</p>
+        <h2>Detalles hechos <em>pensando en vos.</em></h2>
+        <p>Unas ideas inspiradas en tus gustos, para acompañarte esta Navidad y seguir explorando, creando y disfrutando.</p>
+      </div>
+      <div class="gift-grid">
+        <article class="gift-card playlist-card">
+          <div class="gift-visual music-visual"><span class="music-disc" aria-hidden="true"></span><span class="visual-star" aria-hidden="true"></span></div>
+          <div class="gift-content"><span class="gift-tag">PARA ESCUCHAR</span><h3>Tu banda sonora</h3><p>Que nunca falten canciones para cantar, bailar y acompañar tus momentos favoritos.</p><a href="https://open.spotify.com/search/Michael%20Jackson%20Octavia%20Super%20Junior" target="_blank" rel="noopener noreferrer">Explorar música ↗</a></div>
+        </article>
+        <article class="gift-card creative-card">
+          <div class="gift-visual design-visual"><span class="design-window" aria-hidden="true"><i></i><i></i><i></i><b></b></span></div>
+          <div class="gift-content"><span class="gift-tag">PARA CREAR</span><h3>Tu rincón creativo</h3><p>Herramientas para diseñar, experimentar con ideas y dar vida a tus proyectos.</p><a href="https://www.canva.com/" target="_blank" rel="noopener noreferrer">Visitar Canva ↗</a><a href="https://www.adobe.com/express/" target="_blank" rel="noopener noreferrer">Explorar Adobe Express ↗</a></div>
+        </article>
+        <article class="gift-card web3-card">
+          <div class="gift-visual web3-visual"><span aria-hidden="true"></span><small>WEB3 / BLOCKCHAIN</small></div>
+          <div class="gift-content"><span class="gift-tag">PARA DESCUBRIR</span><h3>Un mundo descentralizado</h3><p>Recursos introductorios para explorar blockchain, Ethereum y nuevas posibilidades.</p><a href="https://ethereum.org/es/learn/" target="_blank" rel="noopener noreferrer">Aprender sobre Ethereum ↗</a></div>
+        </article>
+      </div>
+      <div class="letter-invitation">
+        <p>Y antes de que termine la aventura, hay una nota navideña para vos.</p>
+        <button class="primary-button" id="letterButton">Leer mi carta de Navidad <span aria-hidden="true">+</span></button>
+      </div>
+    </section>
+
+    <section class="letter-section section" id="letter" aria-hidden="true">
+      <div class="letter-decoration" aria-hidden="true"></div>
+      <div class="letter-paper">
+        <p class="eyebrow"></p>
+        <h2>Para ti, <em>Wara.</em></h2>
+        <p>Los mejores regalos no siempre son los más grandes, sino aquellos que alguien prepara pensando en las pequeñas cosas que nos hacen felices.</p>
+        <p>Espero que nunca pierdas esa curiosidad por descubrir cosas nuevas, esa creatividad para crear y esas ganas de construir proyectos increíbles.</p>
+        <p>Que esta Navidad esté llena de momentos bonitos, nuevas historias, música, diversión y muchos proyectos por construir.</p>
+        <p class="signature">¡Feliz Navidad, Wara!</p>
+        <div class="letter-footer">DE TU AMIGO SECRETO · NAVIDAD 2026</div>
+      </div>
+    </section>
+
+    <section class="closing section" aria-hidden="true">
+      <span class="closing-star" aria-hidden="true"></span>
+      <div class="confetti" aria-hidden="true"></div>
+      <h2>Que esta Navidad<br>esté llena de <em>momentos bonitos.</em></h2>
+      <p>Gracias por dejarme prepararte este regalo virtual, Wara.</p>
+      <a href="#inicio" class="back-top">VOLVER AL INICIO ↑</a>
+    </section>
+  </main>
+
+  <footer><span>UN REGALO VIRTUAL PARA WARA</span><span>FOTOS DE <a href="https://unsplash.com/" target="_blank" rel="noopener noreferrer">UNSPLASH</a> · HECHO CON MUCHO CARIÑO</span></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
